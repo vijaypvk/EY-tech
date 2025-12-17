@@ -1,0 +1,55 @@
+{
+  "testCosts": {
+    "DL380G11-001": { "baseTestCost": 15000, "extendedTestCost": 8000 },
+    "DL380G11-002": { "baseTestCost": 12000, "extendedTestCost": 6000 },
+    "DL360G11-001": { "baseTestCost": 10000, "extendedTestCost": 5000 },
+    "R750XA-001": { "baseTestCost": 18000, "extendedTestCost": 10000 },
+    "R750-002": { "baseTestCost": 11000, "extendedTestCost": 6000 },
+    "R640-001": { "baseTestCost": 8000, "extendedTestCost": 4000 },
+    "X12-001": { "baseTestCost": 14000, "extendedTestCost": 7500 },
+    "X11-002": { "baseTestCost": 9500, "extendedTestCost": 5000 },
+    "CISCO-UCS-001": { "baseTestCost": 16000, "extendedTestCost": 9000 },
+    "CISCO-UCS-002": { "baseTestCost": 9000, "extendedTestCost": 4500 }
+  },
+  "serviceCosts": {
+    "DL380G11-001": { "installationCost": 12000, "configurationCost": 8000, "migrationCost": 15000 },
+    "DL380G11-002": { "installationCost": 10000, "configurationCost": 6000, "migrationCost": 12000 },
+    "DL360G11-001": { "installationCost": 8000, "configurationCost": 5000, "migrationCost": 10000 },
+    "R750XA-001": { "installationCost": 15000, "configurationCost": 10000, "migrationCost": 18000 },
+    "R750-002": { "installationCost": 9000, "configurationCost": 6000, "migrationCost": 11000 },
+    "R640-001": { "installationCost": 6000, "configurationCost": 4000, "migrationCost": 8000 },
+    "X12-001": { "installationCost": 11000, "configurationCost": 7000, "migrationCost": 13000 },
+    "X11-002": { "installationCost": 7500, "configurationCost": 5000, "migrationCost": 9000 },
+    "CISCO-UCS-001": { "installationCost": 13000, "configurationCost": 8500, "migrationCost": 16000 },
+    "CISCO-UCS-002": { "installationCost": 7000, "configurationCost": 4500, "migrationCost": 9500 }
+  },
+  "supportCosts": {
+    "year1": {
+      "DL380G11-001": { "basicSupport": 18500, "premiumSupport": 27750, "enterpriseSupport": 37000 },
+      "DL380G11-002": { "basicSupport": 14500, "premiumSupport": 21750, "enterpriseSupport": 29000 },
+      "DL360G11-001": { "basicSupport": 12500, "premiumSupport": 18750, "enterpriseSupport": 25000 },
+      "R750XA-001": { "basicSupport": 24500, "premiumSupport": 36750, "enterpriseSupport": 49000 },
+      "R750-002": { "basicSupport": 9800, "premiumSupport": 14700, "enterpriseSupport": 19600 },
+      "R640-001": { "basicSupport": 6500, "premiumSupport": 9750, "enterpriseSupport": 13000 },
+      "X12-001": { "basicSupport": 16500, "premiumSupport": 24750, "enterpriseSupport": 33000 },
+      "X11-002": { "basicSupport": 8900, "premiumSupport": 13350, "enterpriseSupport": 17800 },
+      "CISCO-UCS-001": { "basicSupport": 19500, "premiumSupport": 29250, "enterpriseSupport": 39000 },
+      "CISCO-UCS-002": { "basicSupport": 7800, "premiumSupport": 11700, "enterpriseSupport": 15600 }
+    }
+  },
+  "margins": {
+    "hardware": 0.25,
+    "services": 0.35,
+    "support": 0.40
+  },
+  "discounts": {
+    "volume": {
+      "5-10": 0.05,
+      "11-20": 0.08,
+      "21-50": 0.12,
+      "51+": 0.15
+    },
+    "enterprise": 0.10,
+    "government": 0.15
+  }
+}
